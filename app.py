@@ -7,6 +7,7 @@ app = Flask(__name__)
 model = load("random_forest_model_4_features.joblib")
 
 # Debug
+
 print(type(model))
 
 try:
